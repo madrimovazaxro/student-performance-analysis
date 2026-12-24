@@ -53,6 +53,25 @@ The dataset contains 1,000 student records and 8 columns, including:
 - Evaluate models using MAE, RMSE, and R²
 - Interpret model performance and limitations
 
+## Project Structure
+
+```text
+student-performance-analysis/
+│
+├── assets/
+│   └── project-banner.png
+│
+├── data/
+│   └── README.md
+│
+├── notebooks/
+│   └── student_performance_analysis.ipynb
+│
+├── .gitignore
+├── LICENSE
+├── README.md
+└── requirements.txt
+```
 ## Tools and Technologies
 
 - Python
