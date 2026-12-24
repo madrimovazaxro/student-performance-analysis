@@ -2,6 +2,15 @@
 ![Student Performance Analysis Banner](assets/project-banner.png)
 ![Project Status](https://img.shields.io/badge/Status-In%20Progress-orange)
 
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Dataset](#dataset)
+- [Work Completed](#work-completed)
+- [In Progress](#in-progress)
+- [Planned Work](#planned-work)
+- [Tools and Technologies](#tools-and-technologies)
+- [Project Status](#project-status)
 ## Project Overview
 
 This project explores student academic performance through exploratory data analysis (EDA) and statistical analysis, followed by supervised machine learning.
