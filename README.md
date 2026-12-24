@@ -1,4 +1,5 @@
 # Student Performance Analysis
+![Student Performance Analysis Banner](assets/project-banner.png)
 ![Project Status](https://img.shields.io/badge/Status-In%20Progress-orange)
 
 ## Project Overview
